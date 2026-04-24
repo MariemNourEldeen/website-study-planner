@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasks - Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-graduation-cap"></i> Study Planner</a>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="planner.html"><i class="fas fa-calendar-alt"></i> Planner</a></li>
+        <li><a href="tasks.html"><i class="fas fa-check-circle"></i> Tasks</a></li>
+        <li><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="translator.html"><i class="fas fa-language"></i> Translator</a></li>
+        <li><a href="timer.html"><i class="fas fa-stopwatch"></i> Timer</a></li>
+        <li><a href="motivation.html"><i class="fas fa-lightbulb"></i> Motivation</a></li>
+        <li><a href="study-tips.html"><i class="fas fa-book-open"></i> Tips</a></li>
+        <li><a href="login.html" id="nav-login"><i class="fas fa-user"></i> Login</a></li>
+        <li><a href="#" id="nav-logout" class="logout-btn" style="display:none;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        <li><button class="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <div class="page-header">
+      <h1><i class="fas fa-check-circle"></i> Tasks</h1>
+      <p>Manage your daily to-do list and stay productive.</p>
+    </div>
+
+    <!-- Add Task -->
+    <div class="card" style="margin-bottom:1.5rem;">
+      <div style="display:flex;gap:1rem;">
+        <input type="text" class="form-input" id="task-input" placeholder="What do you need to do?">
+        <button class="btn btn-primary" id="add-task-btn"><i class="fas fa-plus"></i> Add</button>
+      </div>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="tasks-toolbar">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" class="form-input" id="search-tasks" placeholder="Search tasks...">
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="pending">Pending</button>
+        <button class="filter-tab" data-filter="completed">Completed</button>
+      </div>
+    </div>
+
+    <!-- Task List -->
+    <div class="task-list" id="task-list">
+      <!-- Tasks injected by JS -->
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

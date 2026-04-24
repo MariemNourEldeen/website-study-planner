@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-graduation-cap"></i> Study Planner</a>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="planner.html"><i class="fas fa-calendar-alt"></i> Planner</a></li>
+        <li><a href="tasks.html"><i class="fas fa-check-circle"></i> Tasks</a></li>
+        <li><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="translator.html"><i class="fas fa-language"></i> Translator</a></li>
+        <li><a href="timer.html"><i class="fas fa-stopwatch"></i> Timer</a></li>
+        <li><a href="motivation.html"><i class="fas fa-lightbulb"></i> Motivation</a></li>
+        <li><a href="study-tips.html"><i class="fas fa-book-open"></i> Tips</a></li>
+        <li><a href="login.html" id="nav-login"><i class="fas fa-user"></i> Login</a></li>
+        <li><a href="#" id="nav-logout" class="logout-btn" style="display:none;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        <li><button class="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <div class="page-header">
+      <h1><i class="fas fa-chart-line"></i> Dashboard</h1>
+      <p>Track your productivity and upcoming exams.</p>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon blue"><i class="fas fa-clipboard-list"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-total">0</h3>
+          <p>Total Tasks</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green"><i class="fas fa-check"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-completed">0</h3>
+          <p>Completed</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon orange"><i class="fas fa-clock"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-pending">0</h3>
+          <p>Pending</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon red"><i class="fas fa-calendar-day"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-exams">0</h3>
+          <p>Upcoming Exams</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress Section -->
+    <div class="progress-section">
+      <h3 style="margin-bottom:0.5rem;"><i class="fas fa-bullseye"></i> Overall Progress</h3>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill" style="width:0%">0%</div>
+      </div>
+      <p class="motivation-message" id="motivation-message">Let's get started!</p>
+    </div>
+
+    <!-- Exam Countdown Section -->
+    <div class="page-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+      <div>
+        <h2><i class="fas fa-hourglass-half"></i> Exam Countdown</h2>
+        <p>Keep track of your upcoming exams.</p>
+      </div>
+      <button class="btn btn-primary" id="add-exam-btn"><i class="fas fa-plus"></i> Add Exam</button>
+    </div>
+
+    <div class="countdown-section" id="countdown-list">
+      <!-- Countdown cards injected by JS -->
+    </div>
+  </main>
+
+  <!-- Exam Modal -->
+  <div class="modal-overlay" id="exam-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3><i class="fas fa-calendar-plus"></i> Add Exam</h3>
+        <button class="modal-close" onclick="closeModal('exam-modal')"><i class="fas fa-times"></i></button>
+      </div>
+      <form id="exam-form">
+        <div class="form-group">
+          <label class="form-label">Exam Name</label>
+          <input type="text" class="form-input" id="exam-name" placeholder="e.g. Calculus Final" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Exam Date & Time</label>
+          <input type="datetime-local" class="form-input" id="exam-date" required>
+        </div>
+      </form>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="closeModal('exam-modal')">Cancel</button>
+        <button class="btn btn-primary" id="save-exam-btn"><i class="fas fa-save"></i> Save Exam</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

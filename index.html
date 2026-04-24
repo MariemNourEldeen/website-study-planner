@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner - Organize Your Academic Life</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-graduation-cap"></i> Study Planner
+      </a>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="planner.html"><i class="fas fa-calendar-alt"></i> Planner</a></li>
+        <li><a href="tasks.html"><i class="fas fa-check-circle"></i> Tasks</a></li>
+        <li><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="translator.html"><i class="fas fa-language"></i> Translator</a></li>
+        <li><a href="timer.html"><i class="fas fa-stopwatch"></i> Timer</a></li>
+        <li><a href="motivation.html"><i class="fas fa-lightbulb"></i> Motivation</a></li>
+        <li><a href="study-tips.html"><i class="fas fa-book-open"></i> Tips</a></li>
+        <li><a href="login.html" id="nav-login"><i class="fas fa-user"></i> Login</a></li>
+        <li><a href="#" id="nav-logout" class="logout-btn" style="display:none;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        <li><button class="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container fade-in">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Study Planner</h1>
+      <p>Your all-in-one academic companion. Organize your schedule, track tasks, monitor progress, and ace your exams with smart planning tools.</p>
+      <a href="planner.html" class="btn btn-primary" style="font-size:1.1rem;padding:0.875rem 2rem;">
+        <i class="fas fa-rocket"></i> Get Started
+      </a>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-calendar-week"></i></div>
+        <h3>Weekly Planner</h3>
+        <p>Build your perfect study timetable. Add, edit, and organize sessions across the week with ease.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-tasks"></i></div>
+        <h3>Task Manager</h3>
+        <p>Stay on top of your to-do list. Add tasks, mark them complete, and filter by status anytime.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
+        <h3>Progress Dashboard</h3>
+        <p>Visualize your productivity. Track completion rates and get motivated with real-time insights.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-hourglass-half"></i></div>
+        <h3>Exam Countdown</h3>
+        <p>Never miss a deadline. Add your exam dates and watch the countdown to stay prepared.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-language"></i></div>
+        <h3>Translator</h3>
+        <p>Translate text between any languages instantly. Supports long paragraphs for all your study needs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-stopwatch"></i></div>
+        <h3>Focus Timer</h3>
+        <p>Boost concentration with the Pomodoro technique. Study for 25 minutes, then take a well-earned break.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+        <h3>Daily Motivation</h3>
+        <p>Fuel your study sessions with powerful quotes from great minds. Auto-rotating inspiration on demand.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+        <h3>Study Tips</h3>
+        <p>Learn proven techniques to focus better, manage time, avoid distractions, and retain information.</p>
+      </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section" id="quote-container">
+      <p class="quote-text">Loading inspiration...</p>
+      <p class="quote-author"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

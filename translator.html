@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Translator - Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-graduation-cap"></i> Study Planner</a>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="planner.html"><i class="fas fa-calendar-alt"></i> Planner</a></li>
+        <li><a href="tasks.html"><i class="fas fa-check-circle"></i> Tasks</a></li>
+        <li><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="translator.html"><i class="fas fa-language"></i> Translator</a></li>
+        <li><a href="timer.html"><i class="fas fa-stopwatch"></i> Timer</a></li>
+        <li><a href="motivation.html"><i class="fas fa-lightbulb"></i> Motivation</a></li>
+        <li><a href="study-tips.html"><i class="fas fa-book-open"></i> Tips</a></li>
+        <li><a href="login.html" id="nav-login"><i class="fas fa-user"></i> Login</a></li>
+        <li><a href="#" id="nav-logout" class="logout-btn" style="display:none;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        <li><button class="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <div class="page-header">
+      <h1><i class="fas fa-language"></i> Translator</h1>
+      <p>Translate text between any languages instantly. Supports long paragraphs.</p>
+    </div>
+
+    <div class="translator-grid">
+      <!-- Input Panel -->
+      <div class="translator-panel">
+        <div class="translator-toolbar">
+          <label class="form-label">From</label>
+          <select class="form-input" id="trans-from">
+            <option value="en">English</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="zh">Chinese</option>
+            <option value="ar">Arabic</option>
+            <option value="hi">Hindi</option>
+            <option value="tr">Turkish</option>
+            <option value="pl">Polish</option>
+            <option value="nl">Dutch</option>
+          </select>
+        </div>
+        <textarea class="form-input translator-textarea" id="trans-input" placeholder="Type or paste text to translate..."></textarea>
+        <div class="translator-actions">
+          <button class="btn btn-secondary" id="trans-clear"><i class="fas fa-eraser"></i> Clear</button>
+          <button class="btn btn-primary" id="trans-btn"><i class="fas fa-exchange-alt"></i> Translate</button>
+        </div>
+      </div>
+
+      <!-- Output Panel -->
+      <div class="translator-panel">
+        <div class="translator-toolbar">
+          <label class="form-label">To</label>
+          <select class="form-input" id="trans-to">
+            <option value="es">Spanish</option>
+            <option value="en">English</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="zh">Chinese</option>
+            <option value="ar">Arabic</option>
+            <option value="hi">Hindi</option>
+            <option value="tr">Turkish</option>
+            <option value="pl">Polish</option>
+            <option value="nl">Dutch</option>
+          </select>
+        </div>
+        <textarea class="form-input translator-textarea" id="trans-output" placeholder="Translation will appear here..." readonly></textarea>
+        <div class="translator-actions">
+          <button class="btn btn-secondary" id="trans-copy"><i class="fas fa-copy"></i> Copy</button>
+          <button class="btn btn-secondary" id="trans-swap"><i class="fas fa-retweet"></i> Swap</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
